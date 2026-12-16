@@ -1,0 +1,29 @@
+/* The Clockwork Conservatory — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #101d1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 620px at 50% -10%, #2c4a3e 0%, #16261f 55%, #0c1713 100%);
+}
+#stage { width: min(1240px, 100vw, calc((100vh - 36px) * 1240 / 780)); padding: 6px; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(214, 178, 94, 0.35);
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+#fallback-note {
+  margin: 6px 2px 0;
+  color: #9db8a8;
+  font-size: 13px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
