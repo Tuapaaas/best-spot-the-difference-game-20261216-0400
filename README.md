@@ -5,6 +5,9 @@
 ![differences](https://img.shields.io/badge/differences-55%20hidden-c95d8a)
 ![tech](https://img.shields.io/badge/tech-canvas%202D%20%C2%B7%20no%20libraries-3e6b7d)
 ![license](https://img.shields.io/badge/license-MIT-blue)
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Tuapaaas/best-spot-the-difference-game-20261216-0400/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Tuapaaas/best-spot-the-difference-game-20261216-0400/reward.svg)
 
 A spot-the-difference game set in a brass-and-glass conservatory where the
 plants grow beside turning gears. Each of the six rooms is painted twice —
